@@ -25,6 +25,8 @@ const config: QuartzConfig = {
       ".obsidian",
       "node_modules",
       ".git",
+      "public", 
+      ".quartz-cache"
     ],
     defaultDateType: "created",
     theme: {
