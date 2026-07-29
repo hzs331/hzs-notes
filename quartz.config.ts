@@ -17,7 +17,7 @@ const config: QuartzConfig = {
       provider: "plausible",
     },
     locale: "zh-CN",
-    baseUrl: process.env.BASE_URL ?? "hzs331.github.io",
+    baseUrl: process.env.BASE_URL ?? "hzs331.github.io/hzs-notes",
     ignorePatterns: [
       "private",
       "xx-归档",
